@@ -8,8 +8,8 @@ def launch_game():
     # Path to the completely isolated virtual environment python executable
     venv_python = os.path.join(base_dir, "venv", "Scripts", "python.exe")
     
-    # Path to the actual game code inside the venv
-    main_script = os.path.join(base_dir, "venv", "ArenaShooter", "main.py")
+    # Path to the actual game code in the project root
+    main_script = os.path.join(base_dir, "ArenaShooter", "main.py")
     
     print("Launching the 2D PyOpenGL Arena Shooter...")
     print(f"Using isolated Python Context: {venv_python}")
